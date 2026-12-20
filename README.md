@@ -1,19 +1,13 @@
-# 加速世界 (AccelWorld)
+# 加速世界 (AccelWorld) 客户端发布仓库
 
-加速世界官方客户端发布仓库，请在 [Releases](https://github.com/xindady/AccelWorld/releases) 页面下载对应平台的最新版本（两端均已支持应用内自动检测与一键内置更新）。
+本仓库仅用于托管加速世界 **Windows PC** 与 **Android** 官方正式版安装包（GitHub Releases）及应用内自动更新分发。
 
-## Windows PC 端（V1.0-PC）
+## 最新版本
 
-- **下载地址**：前往 [V1.0-PC Release](https://github.com/xindady/AccelWorld/releases/tag/V1.0-PC) 下载 `AccelWorld-V1.0-PC-win64-portable.zip`
-- **系统要求**：Windows 10 / 11（64 位）
-- **使用说明**：解压后直接双击 `AccelWorld.exe` 运行；首次启用「虚拟网卡 (TUN)」按提示授予一次系统服务安装权限即可。
+| 平台 | 最新版本 | 发布说明 | 下载地址 |
+| :--- | :--- | :--- | :--- |
+| **Windows (x64)** | `V1.0.1-PC` | 修复虚拟网卡（TUN）下微信发图失败；套餐卡片新增实时在线设备数查看 | [查看 V1.0.1-PC Release](https://github.com/xindady/AccelWorld/releases/tag/V1.0.1-PC) |
+| **Android (arm64-v8a)** | `V2.6` | 套餐卡片新增实时在线设备数查看与一键刷新 | [查看 V2.6 Release](https://github.com/xindady/AccelWorld/releases/tag/V2.6) |
 
-## Android 安卓端（V2.5）
-
-- **下载地址**：前往 [V2.5 Release](https://github.com/xindady/AccelWorld/releases/tag/V2.5) 下载 `AccelWorld-V2.5.apk`
-- **系统要求**：Android 8.0+ / 鸿蒙系统（`arm64-v8a`）
-- **使用说明**：安装后登录即可使用，后续新版本可在「设置 → 检查更新」直接应用内下载校验并一键安装。
-
-## 官网入口
-
-- https://www.jiasushijie88.top
+## 应用内自动更新
+- Windows `V1.0-PC` 及以上版本、Android `V2.5` 及以上版本均已内置 GitHub Releases 自动更新，可在软件内 **设置 → 检查更新** 一键下载校验并完成升级。
