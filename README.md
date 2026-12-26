@@ -6,7 +6,7 @@
 
 | 平台 | 最新版本 | 发布说明 | 下载地址 |
 | :--- | :--- | :--- | :--- |
-| **Windows (x64)** | `V1.0.4-PC` | 优化主窗口默认尺寸至 `1020×684`（最大 `1140×740`），完整展示实时流量波形图与局域网代理地址 | [查看 V1.0.4-PC Release](https://github.com/xindady/AccelWorld/releases/tag/V1.0.4-PC) |
+| **Windows (x64)** | `V1.0.5-PC` | 优化主窗口默认尺寸至 `1020×684`（最大 `1140×740`），完整展示实时流量波形图与局域网代理地址 | [查看 V1.0.5-PC Release](https://github.com/xindady/AccelWorld/releases/tag/V1.0.5-PC) |
 | **Android (arm64-v8a)** | `V2.6` | 套餐卡片新增实时在线设备数查看与一键刷新 | [查看 V2.6 Release](https://github.com/xindady/AccelWorld/releases/tag/V2.6) |
 
 ## 应用内自动更新
